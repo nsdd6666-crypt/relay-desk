@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="relay-token" content="__TOKEN__" />
+    <title>Relay Desk · 接力台</title>
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <aside>
+        <div class="brand">
+          <img src="/mark.svg" width="37" height="37" alt="" />Relay Desk<button
+            class="ico mobile"
+            data-do="side"
+            aria-label="收起菜单"
+            data-icon="close"
+          ></button>
+        </div>
+        <button class="btn primary new" data-do="create">
+          <span data-icon="plus"></span>新建任务
+        </button>
+        <div class="section-title">
+          我的任务<button
+            class="ico"
+            data-do="search"
+            title="搜索任务"
+            aria-label="搜索任务"
+            data-icon="search"
+          ></button>
+        </div>
+        <input
+          id="search"
+          type="search"
+          placeholder="搜索任务名称"
+          aria-label="搜索任务名称"
+          hidden
+        />
+        <nav id="tasks" aria-label="任务列表"></nav>
+        <div class="connections">
+          <div class="section-title">
+            模型接入<button
+              class="ico"
+              data-do="refresh"
+              data-icon="refresh"
+              title="重新检查登录状态"
+              aria-label="重新检查登录状态"
+            ></button>
+          </div>
+          <div id="providers"></div>
+        </div>
+        <footer>
+          <button data-do="help" class="plain"><span data-icon="help"></span>使用说明</button
+          ><button
+            data-do="shutdown"
+            class="ico"
+            title="关闭本地服务"
+            aria-label="关闭本地服务"
+            data-icon="power"
+          ></button>
+        </footer>
+      </aside>
+      <button id="veil" data-do="side" aria-label="收起菜单"></button>
+      <section class="workspace">
+        <header>
+          <button
+            class="ico"
+            data-do="side"
+            title="切换侧栏"
+            aria-label="切换侧栏"
+            data-icon="panel"
+          ></button>
+          <span class="separator"></span>
+          <span class="crumb">工作台</span><span class="crumb" data-icon="right"></span>
+          <span id="bread"></span>
+          <button class="connection" data-do="clients">
+            <i class="dot"></i><span id="connect">正在连接</span>
+          </button>
+          <button
+            class="ico"
+            data-do="theme"
+            aria-label="切换明暗主题"
+            title="切换明暗主题"
+            data-icon="moon"
+          ></button>
+        </header>
+        <main id="page"><div class="blank">正在加载项目…</div></main>
+      </section>
+    </div>
+    <dialog id="modal">
+      <div id="modalTop">
+        <h2 id="modalTitle"></h2>
+        <button data-do="close" class="ico" data-icon="close" aria-label="关闭"></button>
+      </div>
+      <div id="modalBody"></div>
+      <div id="modalFoot"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

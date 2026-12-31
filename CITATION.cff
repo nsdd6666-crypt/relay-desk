@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If Relay Desk helps your work, please cite this software or link to the project."
+type: software
+title: "Relay Desk"
+version: 0.1.0
+authors:
+  - name: "nsdd6666-crypt"
+    website: "https://github.com/nsdd6666-crypt"
+repository-code: "https://github.com/nsdd6666-crypt/relay-desk"
+license: MIT
+keywords:
+  - agent handoff
+  - coding agents
+  - developer tools
